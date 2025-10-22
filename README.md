@@ -54,5 +54,5 @@ It supports multi-user authentication, advanced task management, and productivit
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/yourusername/taskflow.git
+git clone https://github.com/realaps/taskflow.git
 cd taskflow
